@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Configurações</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- 💙 TEMA AZUL -->
+    <style>
+
+        body {
+            background: linear-gradient(135deg, #050b1a, #0a1f44);
+            color: white;
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            background: linear-gradient(180deg, #06122e, #0b2a5a);
+            border-right: 2px solid #1e5eff;
+        }
+
+        .sidebar h2 {
+            color: #4da3ff;
+        }
+
+        .sidebar nav a {
+            color: #cfe6ff;
+            transition: 0.2s;
+        }
+
+        .sidebar nav a:hover {
+            color: #4da3ff;
+            transform: translateX(5px);
+        }
+
+        .ativo {
+            color: #00a2ff !important;
+        }
+
+        /* TOPBAR */
+        .topbar {
+            background: rgba(0, 60, 150, 0.2);
+            border-bottom: 1px solid #1e5eff;
+        }
+
+        .topbar h2 {
+            color: #4da3ff;
+        }
+
+        /* CONFIG AREA */
+        .config-page {
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 40px;
+        }
+
+        /* CARD */
+        .config-card {
+            width: 260px;
+            padding: 25px;
+            border-radius: 18px;
+
+            background: linear-gradient(145deg, #061a3a, #0a2f66);
+            border: 1px solid #1e5eff;
+
+            box-shadow: 0 0 20px rgba(30, 94, 255, 0.25);
+
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .config-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 30px rgba(30, 94, 255, 0.5);
+        }
+
+        .config-card i {
+            color: #4da3ff;
+            margin-bottom: 10px;
+        }
+
+        .config-card h2 {
+            color: #cfe6ff;
+            margin-bottom: 10px;
+        }
+
+        .config-card p {
+            font-size: 14px;
+            color: #a9cfff;
+            margin-bottom: 15px;
+        }
+
+        .config-card button {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 8px;
+
+            background: #1e5eff;
+            color: white;
+
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .config-card button:hover {
+            background: #00a2ff;
+            transform: scale(1.05);
+        }
+
+        /* BOTÃO SAIR DIFERENTE */
+        .btn-sair {
+            background: #ff3b3b !important;
+        }
+
+        .btn-sair:hover {
+            background: #ff1f1f !important;
+        }
+
+        /* PERFIL */
+        .perfil-popup {
+            background: #061a3a;
+            border: 1px solid #1e5eff;
+        }
+
+        .perfil-topo h2 {
+            color: #4da3ff;
+        }
+
+        .xp-bar {
+            background: #0b2a5a;
+        }
+
+        .xp-fill {
+            background: linear-gradient(90deg, #1e5eff, #00a2ff);
+        }
+
+        .perfil-menu button {
+            background: #0b2a5a;
+            color: #cfe6ff;
+            border: 1px solid #1e5eff;
+            transition: 0.2s;
+        }
+
+        .perfil-menu button:hover {
+            background: #1e5eff;
+            color: white;
+        }
+
+        .logout {
+            background: #ff3b3b !important;
+            border: none !important;
+        }
+
+    </style>
+
+</head>
+
+<body class="config-page-body">
+
+    <aside class="sidebar">
+
+        <h2>Academia</h2>
+
+        <nav>
+
+    <a href="casa.html">
+        <i class="fa-solid fa-house"></i>
+        <span>Casa</span>
+    </a>
+
+    <a href="missoes.html">
+        <i class="fa-solid fa-bullseye"></i>
+        <span>Missões</span>
+    </a>
+
+    <a href="planilha.html">
+        <i class="fa-solid fa-clipboard-list"></i>
+        <span>Planilha</span>
+    </a>
+
+    <a class="ativo" href="configuracoes.html">
+        <i class="fa-solid fa-gear"></i>
+        <span>Configurações</span>
+    </a>
+
+    <a href="status.html">
+        <i class="fa-solid fa-chart-column"></i>
+        <span>Status</span>
+    </a>
+
+    <a href="ranking.html">
+        <i class="fa-solid fa-trophy"></i>
+        <span>Ranking</span>
+    </a>
+
+</nav>
+
+        <!-- PERFIL -->
+        <div class="perfil-container">
+
+            <div class="perfil" id="perfilBtn">
+                <i class="fa-solid fa-user"></i>
+                <p>Perfil</p>
+            </div>
+
+            <div class="perfil-popup" id="perfilPopup">
+
+                <div class="perfil-banner"></div>
+
+                <div class="perfil-topo">
+
+                    <div class="avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <h2>Thallys</h2>
+
+                    <p>Level 5</p>
+
+                    <div class="xp-bar">
+                        <div class="xp-fill"></div>
+                    </div>
+
+                    <span>420 / 500 XP</span>
+
+                </div>
+
+                <div class="perfil-menu">
+
+    <button onclick="location.href='status.html'">
+        <i class="fa-solid fa-chart-column"></i>
+        Status
+    </button>
+
+    <button onclick="location.href='missoes.html'">
+        <i class="fa-solid fa-bullseye"></i>
+        Missões
+    </button>
+
+    <button onclick="location.href='planilha.html'">
+        <i class="fa-solid fa-clipboard-list"></i>
+        Planilha
+    </button>
+
+    <button onclick="location.href='ranking.html'">
+        <i class="fa-solid fa-trophy"></i>
+        Ranking
+    </button>
+
+    <button onclick="location.href='configuracoes.html'">
+        <i class="fa-solid fa-gear"></i>
+        Configurações
+    </button>
+
+    <button class="logout" onclick="location.href='index.html'">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        Sair
+    </button>
+
+</div>
+            </div>
+
+        </div>
+
+    </aside>
+
+    <main class="conteudo">
+
+        <header class="topbar">
+            <h2>⚙ Configurações</h2>
+        </header>
+
+        <div class="config-page">
+
+            <div class="config-card">
+                <i class="fa-solid fa-palette fa-3x"></i>
+                <h2>Cor Principal</h2>
+                <p>Escolha a cor principal do site.</p>
+                <button>Alterar Cor</button>
+            </div>
+
+            <div class="config-card">
+                <i class="fa-solid fa-key fa-3x"></i>
+                <h2>Mudar Senha</h2>
+                <p>Altere sua senha.</p>
+                <button>Mudar Senha</button>
+            </div>
+
+            <div class="config-card">
+                <i class="fa-solid fa-right-from-bracket fa-3x"></i>
+                <h2>Sair da Conta</h2>
+                <p>Voltar para a tela de login.</p>
+                <button class="btn-sair" onclick="window.location.href='index.html'">
+                    Sair
+                </button>
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

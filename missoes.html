@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Missões</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body class="missoes-page">
+
+    <aside class="sidebar">
+
+        <h2>Academia</h2>
+
+        <nav>
+
+    <a href="casa.html">
+        <i class="fa-solid fa-house"></i>
+        <span>Casa</span>
+    </a>
+
+    <a class="ativo" href="missoes.html">
+        <i class="fa-solid fa-bullseye"></i>
+        <span>Missões</span>
+    </a>
+
+    <a href="planilha.html">
+        <i class="fa-solid fa-clipboard-list"></i>
+        <span>Planilha</span>
+    </a>
+
+    <a href="configuracoes.html">
+        <i class="fa-solid fa-gear"></i>
+        <span>Configurações</span>
+    </a>
+
+    <a href="status.html">
+        <i class="fa-solid fa-chart-column"></i>
+        <span>Status</span>
+    </a>
+
+    <a href="ranking.html">
+        <i class="fa-solid fa-trophy"></i>
+        <span>Ranking</span>
+    </a>
+
+</nav>
+        <!-- PERFIL -->
+        <div class="perfil-container">
+
+            <div class="perfil" id="perfilBtn">
+                <i class="fa-solid fa-user"></i>
+                <p>Perfil</p>
+            </div>
+
+            <div class="perfil-popup" id="perfilPopup">
+
+                <div class="perfil-banner"></div>
+
+                <div class="perfil-topo">
+
+                    <div class="avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <h2>Thallys</h2>
+
+                    <p>Level 5</p>
+
+                    <div class="xp-bar">
+                        <div class="xp-fill"></div>
+                    </div>
+
+                    <span>420 / 500 XP</span>
+
+                </div>
+
+                <div class="perfil-menu">
+
+    <button onclick="location.href='status.html'">
+        <i class="fa-solid fa-chart-column"></i>
+        Status
+    </button>
+
+    <button onclick="location.href='missoes.html'">
+        <i class="fa-solid fa-bullseye"></i>
+        Missões
+    </button>
+
+    <button onclick="location.href='planilha.html'">
+        <i class="fa-solid fa-clipboard-list"></i>
+        Planilha
+    </button>
+
+    <button onclick="location.href='ranking.html'">
+        <i class="fa-solid fa-trophy"></i>
+        Ranking
+    </button>
+
+    <button onclick="location.href='configuracoes.html'">
+        <i class="fa-solid fa-gear"></i>
+        Configurações
+    </button>
+
+    <button class="logout" onclick="location.href='index.html'">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        Sair
+    </button>
+
+</div>
+            </div>
+
+        </div>
+
+    </aside>
+
+    <main class="conteudo">
+
+        <header class="topbar">
+            <h2>🎯 Missões</h2>
+        </header>
+
+        <div class="centro">
+
+            <div class="container">
+
+                <h1>🎮 Missões</h1>
+
+                <p id="xp">XP: 0 | Level: 1</p>
+
+                <!-- 🔥 3 CARDS DE MISSÃO -->
+                <div class="missao">
+
+                    <p class="textoMissao">Carregando...</p>
+                    <p class="timer">⏱️ --</p>
+
+                    <button class="btnPegar">Pegar Missão</button>
+                    <button class="btnXP">Reivindicar XP</button>
+
+                </div>
+
+                <div class="missao">
+
+                    <p class="textoMissao">Carregando...</p>
+                    <p class="timer">⏱️ --</p>
+
+                    <button class="btnPegar">Pegar Missão</button>
+                    <button class="btnXP">Reivindicar XP</button>
+
+                </div>
+
+                <div class="missao">
+
+                    <p class="textoMissao">Carregando...</p>
+                    <p class="timer">⏱️ --</p>
+
+                    <button class="btnPegar">Pegar Missão</button>
+                    <button class="btnXP">Reivindicar XP</button>
+
+                </div>
+
+                <p id="mensagem"></p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

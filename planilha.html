@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Planilha</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body class="planilha-page-body">
+
+    <aside class="sidebar">
+
+        <h2>Academia</h2>
+
+        <nav>
+
+            <a href="casa.html">
+                <i class="fa-solid fa-house"></i>
+                <span>Casa</span>
+            </a>
+
+            <a href="missoes.html">
+                <i class="fa-solid fa-bullseye"></i>
+                <span>Missões</span>
+            </a>
+
+            <a class="ativo" href="planilha.html">
+                <i class="fa-solid fa-clipboard-list"></i>
+                <span>Planilha</span>
+            </a>
+
+            <a href="configuracoes.html">
+                <i class="fa-solid fa-gear"></i>
+                <span>Configurações</span>
+            </a>
+
+            <a href="status.html">
+                <i class="fa-solid fa-chart-column"></i>
+                <span>Status</span>
+            </a>
+
+            <a href="ranking.html">
+                <i class="fa-solid fa-trophy"></i>
+                <span>Ranking</span>
+            </a>
+
+        </nav>
+
+        <!-- PERFIL -->
+        <div class="perfil-container">
+
+            <div class="perfil" id="perfilBtn">
+
+                <i class="fa-solid fa-user"></i>
+
+                <p>Perfil</p>
+
+            </div>
+
+            <div class="perfil-popup" id="perfilPopup">
+
+                <div class="perfil-banner"></div>
+
+                <div class="perfil-topo">
+
+                    <div class="avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <h2>thallys</h2>
+
+                    <p>Level 5</p>
+
+                    <div class="xp-bar">
+                        <div class="xp-fill"></div>
+                    </div>
+
+                    <span>420 / 500 XP</span>
+
+                </div>
+
+                <div class="perfil-menu">
+
+                    <button onclick="location.href='status.html'">
+                        <i class="fa-solid fa-chart-column"></i>
+                        Status
+                    </button>
+
+                    <button onclick="location.href='missoes.html'">
+                        <i class="fa-solid fa-bullseye"></i>
+                        Missões
+                    </button>
+
+                    <button onclick="location.href='planilha.html'">
+                        <i class="fa-solid fa-clipboard-list"></i>
+                        Planilha
+                    </button>
+
+                    <button onclick="location.href='ranking.html'">
+                        <i class="fa-solid fa-trophy"></i>
+                        Ranking
+                    </button>
+
+                    <button onclick="location.href='configuracoes.html'">
+                        <i class="fa-solid fa-gear"></i>
+                        Configurações
+                    </button>
+
+                    <button class="logout" onclick="location.href='index.html'">
+                        <i class="fa-solid fa-right-from-bracket"></i>
+                        Sair
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+    <main class="conteudo">
+
+        <header class="topbar">
+            <h2>📋 Minha Planilha</h2>
+        </header>
+
+        <section class="planilha-page">
+
+            <div class="planilha-grid">
+
+                <!-- Segunda -->
+                <div class="treino-card">
+
+                    <h2>💪 Segunda-feira</h2>
+
+                    <ul>
+                        <li><span>Supino Reto</span><span>4x10</span></li>
+                        <li><span>Supino Inclinado</span><span>3x12</span></li>
+                        <li><span>Crucifixo</span><span>3x12</span></li>
+                        <li><span>Tríceps Pulley</span><span>4x12</span></li>
+                        <li><span>Tríceps Francês</span><span>3x10</span></li>
+                    </ul>
+
+                    <button class="btn-treino" onclick="concluirTreino(this)">
+    ✔ Concluir Treino
+</button>
+
+                </div>
+
+                <!-- Terça -->
+                <div class="treino-card">
+
+                    <h2>🏋️ Terça-feira</h2>
+
+                    <ul>
+                        <li><span>Puxada Alta</span><span>4x10</span></li>
+                        <li><span>Remada Curvada</span><span>4x10</span></li>
+                        <li><span>Remada Baixa</span><span>3x12</span></li>
+                        <li><span>Rosca Direta</span><span>4x10</span></li>
+                        <li><span>Rosca Martelo</span><span>3x12</span></li>
+                    </ul>
+
+                    <button class="btn-treino" onclick="concluirTreino(this)">
+    ✔ Concluir Treino
+</button>
+
+                </div>
+
+                <!-- Quarta -->
+                <div class="treino-card">
+
+                    <h2>🦵 Quarta-feira</h2>
+
+                    <ul>
+                        <li><span>Agachamento</span><span>4x10</span></li>
+                        <li><span>Leg Press</span><span>4x12</span></li>
+                        <li><span>Cadeira Extensora</span><span>3x15</span></li>
+                        <li><span>Mesa Flexora</span><span>3x15</span></li>
+                        <li><span>Panturrilha</span><span>5x20</span></li>
+                    </ul>
+
+                    <button class="btn-treino" onclick="concluirTreino(this)">
+    ✔ Concluir Treino
+</button>
+
+                </div>
+
+                <!-- Quinta -->
+                <div class="treino-card">
+
+                    <h2>🔥 Quinta-feira</h2>
+
+                    <ul>
+                        <li><span>Desenvolvimento</span><span>4x10</span></li>
+                        <li><span>Elevação Lateral</span><span>4x12</span></li>
+                        <li><span>Elevação Frontal</span><span>3x12</span></li>
+                        <li><span>Encolhimento</span><span>4x15</span></li>
+                        <li><span>Abdominal</span><span>4x20</span></li>
+                    </ul>
+
+                    <button class="btn-treino" onclick="concluirTreino(this)">
+    ✔ Concluir Treino
+</button>
+
+                </div>
+
+                <!-- Sexta -->
+                <div class="treino-card">
+
+                    <h2>⚡ Sexta-feira</h2>
+
+                    <ul>
+                        <li><span>Treino Full Body</span><span>-</span></li>
+                        <li><span>Abdominal</span><span>4x20</span></li>
+                        <li><span>Prancha</span><span>3x1 min</span></li>
+                        <li><span>Cardio Leve</span><span>20 min</span></li>
+                        <li><span>Alongamento</span><span>15 min</span></li>
+                    </ul>
+
+                    <button class="btn-treino" onclick="concluirTreino(this)">
+    ✔ Concluir Treino
+</button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

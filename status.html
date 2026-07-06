@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Status</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- 💙 TEMA AZUL -->
+    <style>
+
+        body {
+            background: linear-gradient(135deg, #050b1a, #0a1f44);
+            color: white;
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            background: linear-gradient(180deg, #06122e, #0b2a5a);
+            border-right: 2px solid #1e5eff;
+        }
+
+        .sidebar h2 {
+            color: #4da3ff;
+        }
+
+        .sidebar nav a {
+            color: #cfe6ff;
+            transition: 0.2s;
+        }
+
+        .sidebar nav a:hover {
+            color: #4da3ff;
+            transform: translateX(5px);
+        }
+
+        .ativo {
+            color: #00a2ff !important;
+        }
+
+        /* TOPBAR */
+        .topbar {
+            background: rgba(0, 60, 150, 0.2);
+            border-bottom: 1px solid #1e5eff;
+        }
+
+        .topbar h2 {
+            color: #4da3ff;
+        }
+
+        /* STATUS GRID */
+        .status-page {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            justify-content: center;
+            padding: 40px;
+        }
+
+        /* CARD */
+        .status-card {
+            width: 240px;
+            padding: 20px;
+            border-radius: 18px;
+
+            background: linear-gradient(145deg, #061a3a, #0a2f66);
+            border: 1px solid #1e5eff;
+
+            box-shadow: 0 0 20px rgba(30, 94, 255, 0.25);
+
+            transition: 0.3s;
+        }
+
+        .status-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 30px rgba(30, 94, 255, 0.5);
+        }
+
+        .status-card h2 {
+            color: #cfe6ff;
+            margin-bottom: 15px;
+        }
+
+        /* BARRA */
+        .barra {
+            width: 100%;
+            height: 12px;
+            background: #0b2a5a;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid #1e5eff;
+            margin-bottom: 10px;
+        }
+
+        .barra-preenchida {
+            height: 100%;
+            background: linear-gradient(90deg, #1e5eff, #00a2ff);
+            box-shadow: 0 0 10px #1e5eff;
+            transition: width 0.4s ease-in-out;
+        }
+
+        .status-card p {
+            color: #a9cfff;
+            font-size: 14px;
+        }
+
+        /* PERFIL */
+        .perfil-popup {
+            background: #061a3a;
+            border: 1px solid #1e5eff;
+        }
+
+        .perfil-topo h2 {
+            color: #4da3ff;
+        }
+
+        .xp-bar {
+            background: #0b2a5a;
+        }
+
+        .xp-fill {
+            background: linear-gradient(90deg, #1e5eff, #00a2ff);
+        }
+
+        .perfil-menu button {
+            background: #0b2a5a;
+            color: #cfe6ff;
+            border: 1px solid #1e5eff;
+            transition: 0.2s;
+        }
+
+        .perfil-menu button:hover {
+            background: #1e5eff;
+            color: white;
+        }
+
+        .logout {
+            background: #ff3b3b !important;
+            border: none !important;
+        }
+
+    </style>
+
+</head>
+
+<body class="status-page-body">
+
+    <aside class="sidebar">
+
+        <h2>Academia</h2>
+
+        <nav>
+
+    <a href="casa.html">
+        <i class="fa-solid fa-house"></i>
+        <span>Casa</span>
+    </a>
+
+    <a href="missoes.html">
+        <i class="fa-solid fa-bullseye"></i>
+        <span>Missões</span>
+    </a>
+
+    <a href="planilha.html">
+        <i class="fa-solid fa-clipboard-list"></i>
+        <span>Planilha</span>
+    </a>
+
+    <a href="configuracoes.html">
+        <i class="fa-solid fa-gear"></i>
+        <span>Configurações</span>
+    </a>
+
+    <a class="ativo" href="status.html">
+        <i class="fa-solid fa-chart-column"></i>
+        <span>Status</span>
+    </a>
+
+    <a href="ranking.html">
+        <i class="fa-solid fa-trophy"></i>
+        <span>Ranking</span>
+    </a>
+
+</nav>
+
+        <!-- PERFIL -->
+        <div class="perfil-container">
+
+            <div class="perfil" id="perfilBtn">
+                <i class="fa-solid fa-user"></i>
+                <p>Perfil</p>
+            </div>
+
+            <div class="perfil-popup" id="perfilPopup">
+
+                <div class="perfil-banner"></div>
+
+                <div class="perfil-topo">
+
+                    <div class="avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <h2>Thallys</h2>
+
+                    <p>Level 5</p>
+
+                    <div class="xp-bar">
+                        <div class="xp-fill"></div>
+                    </div>
+
+                    <span>420 / 500 XP</span>
+
+                </div>
+
+                <div class="perfil-menu">
+
+    <button onclick="location.href='status.html'">
+        <i class="fa-solid fa-chart-column"></i>
+        Status
+    </button>
+
+    <button onclick="location.href='missoes.html'">
+        <i class="fa-solid fa-bullseye"></i>
+        Missões
+    </button>
+
+    <button onclick="location.href='planilha.html'">
+        <i class="fa-solid fa-clipboard-list"></i>
+        Planilha
+    </button>
+
+    <button onclick="location.href='ranking.html'">
+        <i class="fa-solid fa-trophy"></i>
+        Ranking
+    </button>
+
+    <button onclick="location.href='configuracoes.html'">
+        <i class="fa-solid fa-gear"></i>
+        Configurações
+    </button>
+
+    <button class="logout" onclick="location.href='index.html'">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        Sair
+    </button>
+
+</div>
+            </div>
+
+        </div>
+
+    </aside>
+
+    <main class="conteudo">
+
+        <header class="topbar">
+            <h2>📊 Status</h2>
+        </header>
+
+        <div class="status-page">
+
+            <div class="status-card">
+                <h2>🏃 Perna</h2>
+                <div class="barra">
+                    <div class="barra-preenchida" style="width:20%;"></div>
+                </div>
+                <p>Nível 1</p>
+            </div>
+
+            <div class="status-card">
+                <h2>💪 Braço</h2>
+                <div class="barra">
+                    <div class="barra-preenchida" style="width:10%;"></div>
+                </div>
+                <p>Nível 0</p>
+            </div>
+
+            <div class="status-card">
+                <h2>🔥 Abdômen</h2>
+                <div class="barra">
+                    <div class="barra-preenchida" style="width:35%;"></div>
+                </div>
+                <p>Nível 2</p>
+            </div>
+
+            <div class="status-card">
+                <h2>🦍 Costas</h2>
+                <div class="barra">
+                    <div class="barra-preenchida" style="width:15%;"></div>
+                </div>
+                <p>Nível 1</p>
+            </div>
+
+            <div class="status-card">
+                <h2>❤️ Cardio</h2>
+                <div class="barra">
+                    <div class="barra-preenchida" style="width:50%;"></div>
+                </div>
+                <p>Nível 3</p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

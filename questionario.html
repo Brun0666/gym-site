@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questionário</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="questionario-page">
+
+<div class="questionario-box">
+
+    <div class="questionario-header">
+        <h1>🏋️ Questionário</h1>
+        <p>Monte seu perfil de treino</p>
+    </div>
+
+    <form id="formQuestionario">
+
+        <label>Nome</label>
+        <input type="text" id="nome" required>
+
+        <label>Idade</label>
+        <input type="number" id="idade" required>
+
+        <label>Peso (kg)</label>
+        <input type="number" id="peso" required>
+
+        <label>Altura (cm)</label>
+        <input type="number" id="altura" required>
+
+        <label>Objetivo</label>
+        <select id="objetivo" required>
+            <option value="emagrecer">Emagrecer</option>
+            <option value="hipertrofia">Hipertrofia</option>
+            <option value="forca">Força</option>
+            <option value="condicionamento">Condicionamento</option>
+        </select>
+
+        <label>Nível de treino</label>
+        <select id="nivel" required>
+            <option value="novato">Novato</option>
+            <option value="intermediario">Intermediário</option>
+            <option value="avancado">Avançado</option>
+        </select>
+
+        <label>Quantos dias por semana treina?</label>
+        <select id="frequencia" required>
+            <option value="1-2">1–2 dias</option>
+            <option value="3-4">3–4 dias</option>
+            <option value="5-6">5–6 dias</option>
+            <option value="7">Todos os dias</option>
+        </select>
+
+        <label>Alguma lesão ou limitação?</label>
+        <select id="lesao" required>
+            <option value="nenhuma">Nenhuma</option>
+            <option value="joelho">Joelho</option>
+            <option value="coluna">Coluna</option>
+            <option value="ombro">Ombro</option>
+            <option value="outra">Outra</option>
+        </select>
+
+        <label>Tipo de treino preferido</label>
+        <select id="tipoTreino" required>
+            <option value="academia">Musculação</option>
+            <option value="calistenia">Calistenia</option>
+            <option value="funcional">Funcional</option>
+            <option value="misto">Misto</option>
+        </select>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+
+</html>

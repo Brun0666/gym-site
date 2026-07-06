@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ranking</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- 💙 TEMA AZUL -->
+    <style>
+        body {
+            background: linear-gradient(135deg, #050b1a, #0a1f44);
+            color: white;
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            background: linear-gradient(180deg, #06122e, #0b2a5a);
+            border-right: 2px solid #1e5eff;
+        }
+
+        .sidebar h2 {
+            color: #4da3ff;
+        }
+
+        .sidebar nav a {
+            color: #cfe6ff;
+            transition: 0.2s;
+        }
+
+        .sidebar nav a:hover {
+            color: #4da3ff;
+            transform: translateX(5px);
+        }
+
+        .ativo {
+            color: #00a2ff !important;
+        }
+
+        /* TOPBAR */
+        .topbar {
+            background: rgba(0, 60, 150, 0.2);
+            border-bottom: 1px solid #1e5eff;
+        }
+
+        .topbar h2 {
+            color: #4da3ff;
+        }
+
+        /* PERGAMINHO -> vira painel azul */
+        .pergaminho {
+            width: 420px;
+            padding: 40px;
+            border-radius: 18px;
+
+            background: linear-gradient(145deg, #061a3a, #0a2f66);
+            border: 2px solid #1e5eff;
+
+            box-shadow: 0 0 25px rgba(30, 94, 255, 0.4);
+            color: #d6ecff;
+        }
+
+        .pergaminho h1 {
+            text-align: center;
+            color: #4da3ff;
+            margin-bottom: 25px;
+        }
+
+        /* LISTA */
+        .ranking-lista li {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(77, 163, 255, 0.2);
+            transition: 0.2s;
+        }
+
+        .ranking-lista li:hover {
+            background: rgba(30, 94, 255, 0.15);
+            border-radius: 6px;
+        }
+
+        .ranking-lista li span {
+            color: #bfe2ff;
+        }
+
+        .ranking-lista li b {
+            color: #4da3ff;
+        }
+
+        /* TOP 3 destaque */
+        .ranking-lista li:nth-child(1) {
+            color: #00c3ff;
+            font-weight: bold;
+        }
+
+        .ranking-lista li:nth-child(2) {
+            color: #7ab6ff;
+            font-weight: bold;
+        }
+
+        .ranking-lista li:nth-child(3) {
+            color: #3f8cff;
+            font-weight: bold;
+        }
+
+        /* PERFIL */
+        .perfil-popup {
+            background: #061a3a;
+            border: 1px solid #1e5eff;
+        }
+
+        .perfil-topo h2 {
+            color: #4da3ff;
+        }
+
+        .xp-bar {
+            background: #0b2a5a;
+        }
+
+        .xp-fill {
+            background: linear-gradient(90deg, #1e5eff, #00a2ff);
+        }
+
+        /* BOTÕES */
+        .perfil-menu button {
+            background: #0b2a5a;
+            color: #cfe6ff;
+            border: 1px solid #1e5eff;
+            transition: 0.2s;
+        }
+
+        .perfil-menu button:hover {
+            background: #1e5eff;
+            color: white;
+        }
+
+        .logout {
+            background: #ff3b3b !important;
+            border: none !important;
+        }
+    </style>
+
+</head>
+
+<body class="ranking-page">
+
+    <aside class="sidebar">
+
+        <h2>Academia</h2>
+
+        <nav>
+
+    <a href="casa.html">
+        <i class="fa-solid fa-house"></i>
+        <span>Casa</span>
+    </a>
+
+    <a href="missoes.html">
+        <i class="fa-solid fa-bullseye"></i>
+        <span>Missões</span>
+    </a>
+
+    <a href="planilha.html">
+        <i class="fa-solid fa-clipboard-list"></i>
+        <span>Planilha</span>
+    </a>
+
+    <a href="configuracoes.html">
+        <i class="fa-solid fa-gear"></i>
+        <span>Configurações</span>
+    </a>
+
+    <a href="status.html">
+        <i class="fa-solid fa-chart-column"></i>
+        <span>Status</span>
+    </a>
+
+    <a class="ativo" href="ranking.html">
+        <i class="fa-solid fa-trophy"></i>
+        <span>Ranking</span>
+    </a>
+
+</nav>
+
+        <!-- PERFIL -->
+        <div class="perfil-container">
+
+            <div class="perfil" id="perfilBtn">
+
+                <i class="fa-solid fa-user"></i>
+                <p>Perfil</p>
+
+            </div>
+
+            <div class="perfil-popup" id="perfilPopup">
+
+                <div class="perfil-banner"></div>
+
+                <div class="perfil-topo">
+
+                    <div class="avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <h2>Thallys</h2>
+
+                    <p>Level 5</p>
+
+                    <div class="xp-bar">
+                        <div class="xp-fill"></div>
+                    </div>
+
+                    <span>420 / 500 XP</span>
+
+                </div>
+
+                <div class="perfil-menu">
+
+    <button onclick="location.href='status.html'">
+        <i class="fa-solid fa-chart-column"></i>
+        Status
+    </button>
+
+    <button onclick="location.href='missoes.html'">
+        <i class="fa-solid fa-bullseye"></i>
+        Missões
+    </button>
+
+    <button onclick="location.href='planilha.html'">
+        <i class="fa-solid fa-clipboard-list"></i>
+        Planilha
+    </button>
+
+    <button onclick="location.href='ranking.html'">
+        <i class="fa-solid fa-trophy"></i>
+        Ranking
+    </button>
+
+    <button onclick="location.href='configuracoes.html'">
+        <i class="fa-solid fa-gear"></i>
+        Configurações</button>
+
+    <button class="logout" onclick="location.href='index.html'">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        Sair
+    </button>
+
+</div>
+            </div>
+
+        </div>
+
+    </aside>
+
+    <main class="conteudo">
+
+        <header class="topbar">
+            <h2>🏆 Ranking Geral</h2>
+        </header>
+
+        <section class="ranking-container">
+
+            <div class="pergaminho">
+
+                <h1>🏆 RANKING GERAL</h1>
+
+                <ol class="ranking-lista">
+
+                    <li><span>ShadowHunter</span> <b>2450 XP</b></li>
+                    <li><span>IronBeast</span> <b>2120 XP</b></li>
+                    <li><span>FireWarrior</span> <b>1890 XP</b></li>
+                    <li><span>NightWolf</span> <b>1580 XP</b></li>
+                    <li><span>LegendaryLamp</span> <b>1360 XP</b></li>
+                    <li><span>MuscleKing</span> <b>1240 XP</b></li>
+                    <li><span>AlphaForce</span> <b>980 XP</b></li>
+                    <li><span>SpeedRunner</span> <b>860 XP</b></li>
+                    <li><span>GymAddict</span> <b>720 XP</b></li>
+                    <li><span>NoPainNoGain</span> <b>610 XP</b></li>
+
+                </ol>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

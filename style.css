@@ -1,0 +1,824 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+/* ================= LOGIN ================= */
+
+body.login-page{
+    background:#181818;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.login-box{
+    width:360px;
+    background:#252525;
+    padding:40px;
+    border-radius:15px;
+}
+
+.login-box input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+}
+
+.login-box button{
+    width:100%;
+    padding:12px;
+    background:#4CAF50;
+    border:none;
+    color:white;
+}
+
+/* ================= QUESTIONÁRIO ================= */
+
+body.questionario-page{
+    background:#111;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.questionario-page .container{
+    width:360px;
+    background:#1e1e1e;
+    padding:20px;
+    color:white;
+}
+
+.questionario-page input,
+.questionario-page select{
+    width:100%;
+    padding:10px;
+    margin:5px 0;
+}
+
+.questionario-page button{
+    width:100%;
+    margin-top:15px;
+    padding:12px;
+    background:#00c853;
+    border:none;
+    color:white;
+    cursor:pointer;
+}
+
+/* ================= TEMA GLOBAL MISSÕES / SITE ================= */
+
+body.missoes-page,
+body.status-page-body,
+body.config-page-body,
+body.ranking-page{
+    background: linear-gradient(135deg, #050b1a, #0a1f44);
+    color:white;
+}
+
+/* ================= SIDEBAR ================= */
+
+.sidebar{
+    width:220px;
+    height:100vh;
+
+    background: linear-gradient(180deg, #06122e, #0b2a5a);
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+
+    padding:25px;
+
+    border-right:2px solid #1e5eff;
+}
+
+.sidebar h2{
+    color:#4da3ff;
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.sidebar nav{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.sidebar nav a{
+    color:#cfe6ff;
+    text-decoration:none;
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+    padding:14px;
+    border-radius:10px;
+
+    transition:.3s;
+}
+
+.sidebar nav a:hover{
+    color:#4da3ff;
+    transform:translateX(5px);
+}
+
+.sidebar nav a.ativo{
+    color:#00a2ff;
+}
+
+.sidebar i{
+    font-size:22px;
+}
+
+/* ================= PERFIL ================= */
+
+.perfil-container{
+    position:relative;
+}
+
+.perfil{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+
+    padding-top:20px;
+    border-top:1px solid #333;
+
+    cursor:pointer;
+}
+
+.perfil i{
+    font-size:45px;
+    margin-bottom:10px;
+}
+
+.perfil:hover{
+    color:#00c853;
+}
+
+/* popup */
+
+.perfil-popup{
+    position:fixed;
+    left:20px;
+    bottom:20px;
+
+    width:320px;
+
+    background:#061a3a;
+    border:1px solid #1e5eff;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.55);
+
+    display:none;
+
+    z-index:9999;
+}
+
+.perfil-popup.ativo{
+    display:block;
+}
+
+.perfil-banner{
+    height:90px;
+    background:linear-gradient(135deg,#1e5eff,#00a2ff);
+}
+
+.perfil-topo{
+    text-align:center;
+    margin-top:-45px;
+    padding:0 20px 20px;
+}
+
+.avatar{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+
+    background:#0b2a5a;
+    border:6px solid #061a3a;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    margin:auto;
+}
+
+.avatar i{
+    font-size:42px;
+    color:white;
+}
+
+.perfil-topo h2{
+    margin-top:15px;
+    color:#4da3ff;
+}
+
+.perfil-topo p{
+    color:#bdbdbd;
+}
+
+/* XP */
+
+.xp-bar{
+    width:100%;
+    height:10px;
+    background:#0b2a5a;
+    border-radius:50px;
+    margin-top:15px;
+    overflow:hidden;
+}
+
+.xp-fill{
+    width:84%;
+    height:100%;
+    background:linear-gradient(90deg,#1e5eff,#00a2ff);
+}
+
+.perfil-topo span{
+    display:block;
+    margin-top:8px;
+    color:#bdbdbd;
+    font-size:13px;
+}
+
+/* menu */
+
+.perfil-menu{
+    padding:10px;
+}
+
+.perfil-menu button{
+    width:100%;
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+    padding:14px;
+    margin-top:6px;
+
+    background:#0b2a5a;
+    border:1px solid #1e5eff;
+
+    border-radius:10px;
+
+    color:#cfe6ff;
+    cursor:pointer;
+
+    transition:.2s;
+}
+
+.perfil-menu button:hover{
+    background:#1e5eff;
+    color:white;
+}
+
+.logout{
+    margin-top:10px !important;
+    color:#ff6b6b !important;
+    border:none !important;
+    background:#a12626 !important;
+}
+
+/* ================= LAYOUT GERAL ================= */
+
+.conteudo{
+    margin-left:220px;
+    width:calc(100% - 220px);
+    min-height:100vh;
+
+    display:flex;
+    flex-direction:column;
+}
+
+.topbar{
+    height:70px;
+    background:rgba(0,60,150,0.2);
+    border-bottom:1px solid #1e5eff;
+
+    display:flex;
+    align-items:center;
+    padding:0 30px;
+}
+
+.topbar h2{
+    color:#4da3ff;
+}
+
+/* ================= HOME ================= */
+
+.home{
+    flex:1;
+    padding:40px;
+}
+
+.home h1{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.home p{
+    color:#bdbdbd;
+    max-width:700px;
+    line-height:30px;
+}
+
+/* ================= MISSÕES ================= */
+
+.centro{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.container{
+    width:450px;
+
+    margin:auto;
+
+    background:linear-gradient(145deg,#061a3a,#0a2f66);
+    border:1px solid #1e5eff;
+
+    padding:25px;
+    border-radius:15px;
+
+    color:white;
+}
+
+.missao{
+    background:rgba(6,26,58,0.9);
+    border:1px solid #1e5eff;
+
+    padding:15px;
+    margin-top:15px;
+    border-radius:10px;
+}
+
+.missao button{
+    width:100%;
+    margin-top:10px;
+    padding:12px;
+
+    background:#0b2a5a;
+    border:1px solid #1e5eff;
+
+    color:#cfe6ff;
+    cursor:pointer;
+
+    border-radius:8px;
+}
+
+.missao button:hover{
+    background:#1e5eff;
+    color:white;
+}
+
+/* ================= CONFIG ================= */
+
+.config-page{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    flex-wrap:wrap;
+    gap:30px;
+    padding:40px;
+}
+
+.config-card{
+    width:300px;
+
+    background:#061a3a;
+    border:1px solid #1e5eff;
+
+    border-radius:15px;
+    padding:25px;
+
+    text-align:center;
+}
+
+.config-card p{
+    color:#a9cfff;
+    margin-bottom:20px;
+}
+
+.config-card button{
+    width:100%;
+    padding:12px;
+
+    background:#1e5eff;
+    border:none;
+
+    color:white;
+    border-radius:10px;
+
+    cursor:pointer;
+}
+
+.btn-sair{
+    background:#ff3b3b !important;
+}
+
+/* ================= STATUS ================= */
+
+.status-page{
+    padding:40px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.status-card{
+    background:#061a3a;
+    border:1px solid #1e5eff;
+
+    padding:25px;
+    border-radius:15px;
+}
+
+.barra{
+    height:18px;
+    background:#0b2a5a;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.barra-preenchida{
+    height:100%;
+    background:linear-gradient(90deg,#1e5eff,#00a2ff);
+}
+
+/* ================= RANKING ================= */
+
+.ranking-container{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.pergaminho{
+    width:420px;
+
+    background:linear-gradient(145deg,#061a3a,#0a2f66);
+    border:1px solid #1e5eff;
+
+    padding:40px;
+    border-radius:20px;
+
+    box-shadow:0 0 25px rgba(30,94,255,0.3);
+}
+
+.ranking-lista li{
+    display:flex;
+    justify-content:space-between;
+    padding:10px 0;
+
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+body.login-page{
+    background: linear-gradient(135deg, #050b1a, #0a1f44);
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+}
+
+/* CARD */
+.login-box{
+    width:500px;          /* antes era 360px */
+    min-height:420px;     /* deixa o card mais alto */
+
+    background: linear-gradient(145deg, #061a3a, #0a2f66);
+
+    border:1px solid #1e5eff;
+    border-radius:18px;
+
+    padding:50px;
+
+    box-shadow:0 0 30px rgba(30,94,255,0.25);
+
+    text-align:center;
+}
+
+/* HEADER */
+.login-header h1{
+    color:#4da3ff;
+    margin-bottom:5px;
+}
+
+.login-header p{
+    color:#a9cfff;
+    margin-bottom:20px;
+    font-size:14px;
+}
+
+/* INPUTS */
+.login-box input{
+    width:100%;
+    padding:12px;
+
+    margin:8px 0;
+
+    border-radius:10px;
+    border:1px solid #1e5eff;
+
+    background:#0b2a5a;
+    color:white;
+
+    outline:none;
+}
+
+.login-box input::placeholder{
+    color:#a9cfff;
+}
+
+/* BOTÃO */
+.login-box button{
+    width:100%;
+    padding:12px;
+
+    margin-top:15px;
+
+    background: linear-gradient(90deg, #1e5eff, #00a2ff);
+
+    border:none;
+    border-radius:10px;
+
+    color:white;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.2s;
+}
+
+.login-box button:hover{
+    transform:scale(1.03);
+    box-shadow:0 0 15px rgba(30,94,255,0.4);
+}
+
+body.questionario-page{
+    background: linear-gradient(135deg, #050b1a, #0a1f44);
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+}
+
+/* CARD */
+.questionario-box{
+    width:380px;
+
+    background: linear-gradient(145deg, #061a3a, #0a2f66);
+
+    border:1px solid #1e5eff;
+    border-radius:18px;
+
+    padding:30px;
+
+    box-shadow:0 0 30px rgba(30,94,255,0.25);
+
+    text-align:center;
+}
+
+/* HEADER */
+.questionario-header h1{
+    color:#4da3ff;
+    margin-bottom:5px;
+}
+
+.questionario-header p{
+    color:#a9cfff;
+    margin-bottom:20px;
+    font-size:14px;
+}
+
+/* LABELS */
+.questionario-box label{
+    display:block;
+    text-align:left;
+
+    margin-top:10px;
+    margin-bottom:5px;
+
+    color:#cfe6ff;
+    font-size:14px;
+}
+
+/* INPUTS */
+.questionario-box input,
+.questionario-box select{
+    width:100%;
+    padding:12px;
+
+    border-radius:10px;
+
+    border:1px solid #1e5eff;
+
+    background:#0b2a5a;
+    color:white;
+
+    outline:none;
+}
+
+.questionario-box input::placeholder{
+    color:#a9cfff;
+}
+
+/* BOTÃO */
+.questionario-box button{
+    width:100%;
+    padding:12px;
+
+    margin-top:18px;
+
+    background: linear-gradient(90deg, #1e5eff, #00a2ff);
+
+    border:none;
+    border-radius:10px;
+
+    color:white;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.2s;
+}
+
+.questionario-box button:hover{
+    transform:scale(1.03);
+    box-shadow:0 0 15px rgba(30,94,255,0.4);
+}
+
+/* ================= FIX PERFIL POPUP ================= */
+
+.perfil-popup{
+    z-index:99999 !important;
+    position:fixed;
+    left:20px;
+    bottom:20px;
+}
+
+.perfil-container{
+    position:relative;
+    z-index:1000;
+}
+
+.login-erro{
+    margin-top:8px;
+    font-size:13px;
+    color:#ff4d4d;
+    min-height:18px; /* evita pular layout */
+    text-align:left;
+}
+
+#listaMissoes{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin-top:15px;
+}
+
+.card-missao{
+    background:rgba(6,26,58,0.9);
+    border:1px solid #1e5eff;
+    border-radius:12px;
+    padding:15px;
+    text-align:left;
+}
+
+.card-missao h3{
+    margin-bottom:5px;
+    color:#4da3ff;
+}
+
+.card-missao button{
+    margin-top:10px;
+    width:100%;
+    padding:8px;
+    border:none;
+    border-radius:8px;
+    background:#1e5eff;
+    color:white;
+    cursor:pointer;
+}
+
+.card-missao button:hover{
+    background:#00a2ff;
+}
+
+/* ================= PLANILHA ================= */
+
+.planilha-page-body{
+    background: #08142d;
+    color: white;
+}
+
+.planilha-page{
+    width: 100%;
+    min-height: calc(100vh - 70px);
+    padding: 35px;
+    background: transparent; /* deixa aparecer o fundo azul */
+}
+
+.planilha-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 25px;
+}
+
+.treino-card{
+    background: #102a57;
+    border: 2px solid #1e5eff;
+    border-radius: 18px;
+    padding: 22px;
+    box-shadow: 0 0 18px rgba(30,94,255,.35);
+    transition: .25s;
+}
+
+.treino-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(30,94,255,.6);
+}
+
+.treino-card h2{
+    color:#4da3ff;
+    margin-bottom:18px;
+}
+
+.treino-card ul{
+    list-style:none;
+    padding:0;
+    margin:0 0 20px;
+}
+
+.treino-card li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 0;
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.btn-treino{
+    width:100%;
+    padding:13px;
+    border:none;
+    border-radius:10px;
+    background:linear-gradient(90deg,#1e5eff,#00a2ff);
+    color:#fff;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.25s;
+}
+
+.btn-treino:hover{
+    transform:scale(1.03);
+}
+
+/* ================= CONCLUIR TREINO ================= */
+
+.treino-card.concluido{
+    background: #555;
+    border-color: #888;
+    opacity: .7;
+    transition: all .5s ease;
+}
+
+.treino-card.concluido h2,
+.treino-card.concluido li{
+    color: #ddd;
+}
+
+.treino-card.sumir{
+    opacity: 0;
+    transform: scale(.9);
+    transition: all .6s ease;
+}
